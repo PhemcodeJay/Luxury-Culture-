@@ -1,1 +1,1538 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LUXURY CULTURE · SNEAKERS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #0b0b0b;
+      color: #eaeaea;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+    ::selection {
+      background: #c7a45b;
+      color: #0b0b0b;
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1a1a1a;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #c7a45b;
+      border-radius: 10px;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    /* HEADER / NAV */
+    .navbar {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(11, 11, 11, 0.85);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(199, 164, 91, 0.2);
+      padding: 0.9rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      background: linear-gradient(135deg, #f5e6d3, #c7a45b);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-transform: uppercase;
+      cursor: default;
+    }
+    .logo span {
+      font-weight: 300;
+      color: #c7a45b;
+      background: none;
+      -webkit-background-clip: unset;
+      background-clip: unset;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2.5rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+    }
+    .nav-links a {
+      color: #ddd;
+      text-decoration: none;
+      transition: 0.2s;
+      position: relative;
+    }
+    .nav-links a:hover {
+      color: #c7a45b;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background: #c7a45b;
+      transition: width 0.3s;
+    }
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .cart-icon {
+      position: relative;
+      font-size: 1.5rem;
+      color: #eee;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .cart-icon:hover {
+      color: #c7a45b;
+    }
+    .cart-count {
+      position: absolute;
+      top: -8px;
+      right: -12px;
+      background: #c7a45b;
+      color: #0b0b0b;
+      font-size: 0.75rem;
+      font-weight: 800;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 0 10px rgba(199, 164, 91, 0.5);
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at 30% 40%, #1f1b14, #0b0b0b 70%);
+      padding: 2rem;
+    }
+    .hero-content h1 {
+      font-size: 5rem;
+      font-weight: 800;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      text-transform: uppercase;
+    }
+    .hero-content h1 .gold {
+      color: #c7a45b;
+    }
+    .hero-content p {
+      font-size: 1.3rem;
+      font-weight: 300;
+      max-width: 600px;
+      margin: 1.5rem auto 2.5rem;
+      color: #bbb;
+    }
+    .btn {
+      display: inline-block;
+      background: transparent;
+      border: 1.5px solid #c7a45b;
+      color: #c7a45b;
+      padding: 0.9rem 2.8rem;
+      font-weight: 600;
+      font-size: 1rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-radius: 40px;
+      transition: all 0.3s ease;
+      cursor: pointer;
+      backdrop-filter: blur(4px);
+    }
+    .btn:hover {
+      background: #c7a45b;
+      color: #0b0b0b;
+      box-shadow: 0 0 25px rgba(199, 164, 91, 0.4);
+    }
+
+    /* SECTION TITLE */
+    .section-title {
+      font-size: 2.5rem;
+      font-weight: 700;
+      text-align: center;
+      margin-bottom: 1rem;
+      letter-spacing: -0.5px;
+    }
+    .section-sub {
+      text-align: center;
+      color: #999;
+      margin-bottom: 3rem;
+      font-weight: 300;
+      letter-spacing: 1px;
+    }
+
+    /* PRODUCT GRID */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+      padding: 2rem 0 5rem;
+    }
+
+    .product-card {
+      background: #151515;
+      border-radius: 24px;
+      overflow: hidden;
+      transition: transform 0.25s, box-shadow 0.3s;
+      border: 1px solid #2a2a2a;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      border-color: #c7a45b;
+      box-shadow: 0 25px 40px -15px rgba(199, 164, 91, 0.2);
+    }
+
+    .product-img {
+      background: #1e1e1e;
+      height: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .product-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s ease;
+    }
+    .product-card:hover .product-img img {
+      transform: scale(1.05);
+    }
+
+    .product-info {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .product-name {
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+    }
+    .product-brand {
+      font-size: 0.85rem;
+      color: #c7a45b;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 0.8rem;
+    }
+    .product-price {
+      font-size: 1.4rem;
+      font-weight: 700;
+      color: #fff;
+      margin-bottom: 1rem;
+    }
+    .add-to-cart {
+      background: #252525;
+      border: none;
+      color: #eee;
+      padding: 0.8rem 1rem;
+      border-radius: 50px;
+      font-weight: 600;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.2s;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: auto;
+    }
+    .add-to-cart:hover {
+      background: #c7a45b;
+      color: #0b0b0b;
+    }
+
+    /* CART SIDEBAR */
+    .cart-sidebar {
+      position: fixed;
+      top: 0;
+      right: -450px;
+      width: 400px;
+      height: 100vh;
+      background: #111;
+      border-left: 1px solid #2a2a2a;
+      padding: 2rem 1.5rem;
+      transition: right 0.4s cubic-bezier(0.2, 0.9, 0.3, 1);
+      z-index: 2000;
+      display: flex;
+      flex-direction: column;
+      box-shadow: -10px 0 40px rgba(0, 0, 0, 0.8);
+      overflow-y: auto;
+    }
+    .cart-sidebar.open {
+      right: 0;
+    }
+    .cart-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #333;
+      padding-bottom: 1.2rem;
+      margin-bottom: 1rem;
+    }
+    .cart-header h2 {
+      font-size: 1.8rem;
+      font-weight: 600;
+    }
+    .close-cart {
+      font-size: 1.8rem;
+      cursor: pointer;
+      color: #aaa;
+      transition: 0.2s;
+    }
+    .close-cart:hover {
+      color: #c7a45b;
+    }
+
+    .cart-items {
+      flex: 1;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      padding-right: 6px;
+    }
+    .cart-item {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+      background: #1c1c1c;
+      padding: 0.8rem;
+      border-radius: 16px;
+      border: 1px solid #2c2c2c;
+    }
+    .cart-item-icon {
+      font-size: 2.2rem;
+      width: 50px;
+      text-align: center;
+      color: #c7a45b;
+    }
+    .cart-item-details {
+      flex: 1;
+    }
+    .cart-item-name {
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .cart-item-price {
+      color: #c7a45b;
+      font-weight: 600;
+      font-size: 0.9rem;
+    }
+    .cart-item-remove {
+      color: #888;
+      cursor: pointer;
+      font-size: 1.2rem;
+      transition: 0.2s;
+    }
+    .cart-item-remove:hover {
+      color: #ff4d4d;
+    }
+
+    .cart-footer {
+      margin-top: 1.5rem;
+      border-top: 1px solid #333;
+      padding-top: 1.5rem;
+    }
+    .cart-total {
+      display: flex;
+      justify-content: space-between;
+      font-size: 1.3rem;
+      font-weight: 700;
+      margin-bottom: 1.5rem;
+    }
+    .checkout-btn {
+      width: 100%;
+      background: #c7a45b;
+      border: none;
+      padding: 1rem;
+      font-weight: 700;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      color: #0b0b0b;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+    .checkout-btn:hover {
+      background: #dbbd7a;
+      box-shadow: 0 0 20px rgba(199, 164, 91, 0.5);
+    }
+
+    .empty-cart-msg {
+      color: #777;
+      text-align: center;
+      margin-top: 3rem;
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    /* OVERLAY for cart */
+    .overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.6);
+      backdrop-filter: blur(4px);
+      z-index: 1500;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s;
+    }
+    .overlay.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    /* ===== PAYMENT MODAL ===== */
+    .payment-modal-overlay {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0, 0, 0, 0.75);
+      backdrop-filter: blur(6px);
+      z-index: 3000;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 1.5rem;
+      overflow-y: auto;
+    }
+    .payment-modal-overlay.active {
+      display: flex;
+    }
+
+    .payment-modal {
+      background: #141414;
+      border: 1px solid #c7a45b;
+      border-radius: 28px;
+      width: 100%;
+      max-width: 560px;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 2rem 2rem 1.8rem;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.9), 0 0 60px rgba(199, 164, 91, 0.12);
+      position: relative;
+      animation: modalIn 0.3s ease;
+    }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .payment-modal::-webkit-scrollbar {
+      width: 5px;
+    }
+    .payment-modal::-webkit-scrollbar-thumb {
+      background: #c7a45b;
+      border-radius: 10px;
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 1.2rem;
+      right: 1.5rem;
+      font-size: 1.6rem;
+      color: #aaa;
+      cursor: pointer;
+      transition: 0.2s;
+      line-height: 1;
+    }
+    .modal-close:hover {
+      color: #c7a45b;
+      transform: rotate(90deg);
+    }
+
+    .modal-title {
+      font-size: 1.9rem;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.5px;
+    }
+    .modal-title span {
+      color: #c7a45b;
+    }
+    .modal-subtitle {
+      color: #999;
+      font-size: 0.9rem;
+      margin-bottom: 1.8rem;
+      font-weight: 300;
+    }
+
+    .order-summary-box {
+      background: #1c1c1c;
+      border: 1px solid #2c2c2c;
+      border-radius: 16px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1.6rem;
+    }
+    .order-summary-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.95rem;
+      padding: 0.35rem 0;
+      color: #ccc;
+    }
+    .order-summary-row.total {
+      border-top: 1px solid #333;
+      margin-top: 0.6rem;
+      padding-top: 0.8rem;
+      font-weight: 700;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+    .order-summary-row.total .amount {
+      color: #c7a45b;
+    }
+
+    .payment-instructions {
+      background: rgba(199, 164, 91, 0.07);
+      border: 1px dashed rgba(199, 164, 91, 0.45);
+      border-radius: 16px;
+      padding: 1.2rem 1.4rem;
+      margin-bottom: 1.6rem;
+    }
+    .payment-instructions h3 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: #c7a45b;
+      margin-bottom: 0.9rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .payment-instructions ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+    .payment-instructions li {
+      font-size: 0.9rem;
+      color: #ccc;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      line-height: 1.45;
+    }
+    .payment-instructions li i {
+      color: #c7a45b;
+      margin-top: 3px;
+      font-size: 0.85rem;
+      width: 16px;
+      text-align: center;
+    }
+    .payment-instructions .highlight {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    /* Upload area */
+    .upload-section {
+      margin-bottom: 1.4rem;
+    }
+    .upload-section h3 {
+      font-size: 0.95rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #ddd;
+      margin-bottom: 0.8rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .upload-section h3 i {
+      color: #c7a45b;
+    }
+
+    .upload-zone {
+      border: 2px dashed #3a3a3a;
+      border-radius: 16px;
+      padding: 1.6rem 1rem;
+      text-align: center;
+      cursor: pointer;
+      transition: 0.25s;
+      background: #1a1a1a;
+      position: relative;
+      overflow: hidden;
+    }
+    .upload-zone:hover,
+    .upload-zone.dragover {
+      border-color: #c7a45b;
+      background: rgba(199, 164, 91, 0.06);
+    }
+    .upload-zone input[type="file"] {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      cursor: pointer;
+      width: 100%;
+      height: 100%;
+    }
+    .upload-zone-icon {
+      font-size: 2rem;
+      color: #c7a45b;
+      margin-bottom: 0.5rem;
+      opacity: 0.85;
+    }
+    .upload-zone-text {
+      font-size: 0.88rem;
+      color: #aaa;
+    }
+    .upload-zone-text strong {
+      color: #c7a45b;
+      font-weight: 600;
+    }
+    .upload-zone-text small {
+      display: block;
+      margin-top: 0.35rem;
+      color: #666;
+      font-size: 0.78rem;
+    }
+
+    /* Paste area */
+    .paste-zone {
+      margin-top: 0.9rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .paste-zone label {
+      font-size: 0.82rem;
+      color: #999;
+      letter-spacing: 0.5px;
+    }
+    .paste-input {
+      width: 100%;
+      background: #1a1a1a;
+      border: 1px solid #333;
+      border-radius: 12px;
+      padding: 0.85rem 1rem;
+      color: #eee;
+      font-family: 'Inter', sans-serif;
+      font-size: 0.88rem;
+      resize: vertical;
+      min-height: 70px;
+      transition: border-color 0.25s;
+    }
+    .paste-input:focus {
+      outline: none;
+      border-color: #c7a45b;
+      box-shadow: 0 0 0 3px rgba(199, 164, 91, 0.12);
+    }
+    .paste-input::placeholder {
+      color: #555;
+    }
+
+    /* Preview */
+    .proof-preview {
+      margin-top: 0.9rem;
+      display: none;
+      align-items: center;
+      gap: 12px;
+      background: #1c1c1c;
+      border: 1px solid #2c2c2c;
+      border-radius: 14px;
+      padding: 0.8rem 1rem;
+    }
+    .proof-preview.show {
+      display: flex;
+    }
+    .proof-preview-thumb {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid #c7a45b;
+      flex-shrink: 0;
+    }
+    .proof-preview-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .proof-preview-name {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: #eee;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .proof-preview-status {
+      font-size: 0.78rem;
+      color: #25D366;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+    .proof-preview-remove {
+      color: #888;
+      cursor: pointer;
+      font-size: 1.1rem;
+      transition: 0.2s;
+      padding: 6px;
+    }
+    .proof-preview-remove:hover {
+      color: #ff4d4d;
+    }
+
+    .modal-actions {
+      display: flex;
+      gap: 0.9rem;
+      margin-top: 1.6rem;
+      flex-wrap: wrap;
+    }
+    .modal-btn {
+      flex: 1;
+      min-width: 130px;
+      padding: 0.95rem 1.2rem;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 1px;
+      cursor: pointer;
+      transition: 0.2s;
+      border: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    .modal-btn-secondary {
+      background: #222;
+      color: #ccc;
+      border: 1px solid #3a3a3a;
+    }
+    .modal-btn-secondary:hover {
+      background: #2c2c2c;
+      color: #fff;
+    }
+    .modal-btn-primary {
+      background: #c7a45b;
+      color: #0b0b0b;
+    }
+    .modal-btn-primary:hover {
+      background: #dbbd7a;
+      box-shadow: 0 0 22px rgba(199, 164, 91, 0.5);
+    }
+    .modal-btn-primary:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+      box-shadow: none;
+    }
+
+    .demo-note {
+      margin-top: 1rem;
+      font-size: 0.78rem;
+      color: #666;
+      text-align: center;
+      letter-spacing: 0.5px;
+      font-style: italic;
+    }
+
+    /* FLOATING WHATSAPP CHATBOT */
+    .whatsapp-float {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 2500;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+    }
+    .chat-bubble {
+      background: #1e1e1e;
+      border: 1px solid #c7a45b;
+      border-radius: 20px 20px 4px 20px;
+      padding: 1rem 1.5rem;
+      margin-bottom: 12px;
+      max-width: 280px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.7);
+      font-size: 0.9rem;
+      color: #ddd;
+      display: none;
+      animation: fadeIn 0.25s ease;
+    }
+    .chat-bubble.show {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .chat-bubble strong {
+      color: #c7a45b;
+    }
+
+    .whatsapp-btn {
+      background: #25D366;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.4rem;
+      color: white;
+      box-shadow: 0 8px 25px rgba(37, 211, 102, 0.4);
+      cursor: pointer;
+      transition: all 0.25s;
+      border: none;
+    }
+    .whatsapp-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 12px 30px rgba(37, 211, 102, 0.7);
+    }
+
+    /* DEMO MODE BADGE */
+    .demo-badge {
+      position: fixed;
+      bottom: 100px;
+      left: 20px;
+      background: rgba(199, 164, 91, 0.12);
+      border: 1px solid #c7a45b;
+      color: #c7a45b;
+      padding: 0.4rem 1.2rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      font-weight: 600;
+      backdrop-filter: blur(4px);
+      z-index: 100;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      padding: 2.5rem 0;
+      border-top: 1px solid #222;
+      color: #666;
+      font-size: 0.85rem;
+      letter-spacing: 1px;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 700px) {
+      .navbar {
+        padding: 0.8rem 1.2rem;
+      }
+      .nav-links {
+        display: none;
+      }
+      .hero-content h1 {
+        font-size: 3.5rem;
+      }
+      .cart-sidebar {
+        width: 320px;
+      }
+      .section-title {
+        font-size: 2rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .cart-sidebar {
+        width: 100%;
+        right: -100%;
+      }
+      .hero-content h1 {
+        font-size: 2.8rem;
+      }
+      .whatsapp-btn {
+        width: 56px;
+        height: 56px;
+        font-size: 2rem;
+      }
+      .payment-modal {
+        padding: 1.6rem 1.2rem 1.4rem;
+        border-radius: 22px;
+      }
+      .modal-title {
+        font-size: 1.5rem;
+      }
+      .modal-actions {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- DEMO MODE BADGE -->
+  <div class="demo-badge"><i class="fas fa-flask" style="margin-right: 6px;"></i> DEMO MODE</div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="logo">LUXURY<span>CULTURE</span></div>
+    <div class="nav-links">
+      <a href="#">HOME</a>
+      <a href="#">COLLECTION</a>
+      <a href="#">CULTURE</a>
+      <a href="#">CONTACT</a>
+    </div>
+    <div class="cart-icon" id="cartIcon">
+      <i class="fas fa-shopping-bag"></i>
+      <span class="cart-count" id="cartCount">0</span>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>STEP INTO <span class="gold">LEGACY</span></h1>
+      <p>Limited edition sneakers. Curated for the culture. Handcrafted luxury meets streetwear soul.</p>
+      <a href="#collection" class="btn">EXPLORE DROP</a>
+    </div>
+  </section>
+
+  <!-- COLLECTION -->
+  <div class="container" id="collection">
+    <h2 class="section-title">THE <span style="color:#c7a45b;">DROP</span></h2>
+    <p class="section-sub">— exclusive silhouettes —</p>
+
+    <div class="products" id="productGrid">
+      <!-- PRODUCT 1 -->
+      <div class="product-card" data-id="1" data-name="AURA HIGH" data-price="490" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=600&q=80&auto=format&fit=crop" alt="Aura High Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">AURA HIGH</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$490</div>
+          <button class="add-to-cart" data-id="1"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 2 -->
+      <div class="product-card" data-id="2" data-name="VENOM RUNNER" data-price="620" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?w=600&q=80&auto=format&fit=crop" alt="Venom Runner Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">VENOM RUNNER</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$620</div>
+          <button class="add-to-cart" data-id="2"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 3 -->
+      <div class="product-card" data-id="3" data-name="NOIR EDGE" data-price="550" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?w=600&q=80&auto=format&fit=crop" alt="Noir Edge Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">NOIR EDGE</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$550</div>
+          <button class="add-to-cart" data-id="3"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 4 -->
+      <div class="product-card" data-id="4" data-name="GOLDEN ERA" data-price="780" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?w=600&q=80&auto=format&fit=crop" alt="Golden Era Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">GOLDEN ERA</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$780</div>
+          <button class="add-to-cart" data-id="4"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 5 -->
+      <div class="product-card" data-id="5" data-name="CRIMSON FLOW" data-price="540" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?w=600&q=80&auto=format&fit=crop" alt="Crimson Flow Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">CRIMSON FLOW</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$540</div>
+          <button class="add-to-cart" data-id="5"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 6 -->
+      <div class="product-card" data-id="6" data-name="URBAN PHANTOM" data-price="590" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1584735175315-9d5df23860e6?w=600&q=80&auto=format&fit=crop" alt="Urban Phantom Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">URBAN PHANTOM</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$590</div>
+          <button class="add-to-cart" data-id="6"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 7 -->
+      <div class="product-card" data-id="7" data-name="ROYAL DESCENT" data-price="850" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1560769629-975ec94e6a86?w=600&q=80&auto=format&fit=crop" alt="Royal Descent Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">ROYAL DESCENT</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$850</div>
+          <button class="add-to-cart" data-id="7"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+      <!-- PRODUCT 8 -->
+      <div class="product-card" data-id="8" data-name="STEALTH MODE" data-price="670" data-brand="LUXURY CULTURE">
+        <div class="product-img">
+          <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600&q=80&auto=format&fit=crop" alt="Stealth Mode Sneaker" loading="lazy">
+        </div>
+        <div class="product-info">
+          <div class="product-name">STEALTH MODE</div>
+          <div class="product-brand">LUXURY CULTURE</div>
+          <div class="product-price">$670</div>
+          <button class="add-to-cart" data-id="8"><i class="fas fa-plus"></i> ADD TO CART</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h2>YOUR BAG</h2>
+      <div class="close-cart" id="closeCart"><i class="fas fa-times"></i></div>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- dynamic items -->
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span>TOTAL</span>
+        <span id="cartTotal">$0</span>
+      </div>
+      <button class="checkout-btn" id="checkoutBtn"><i class="fas fa-lock" style="margin-right: 8px;"></i> CHECKOUT</button>
+    </div>
+  </div>
+
+  <!-- CART OVERLAY -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ===== PAYMENT MODAL ===== -->
+  <div class="payment-modal-overlay" id="paymentModalOverlay">
+    <div class="payment-modal" id="paymentModal">
+      <div class="modal-close" id="modalClose"><i class="fas fa-times"></i></div>
+      <h2 class="modal-title">SECURE <span>CHECKOUT</span></h2>
+      <p class="modal-subtitle">Complete your payment and upload proof below.</p>
+
+      <!-- Order summary -->
+      <div class="order-summary-box" id="orderSummaryBox">
+        <!-- filled dynamically -->
+      </div>
+
+      <!-- Payment instructions -->
+      <div class="payment-instructions">
+        <h3><i class="fas fa-university"></i> PAYMENT INSTRUCTIONS</h3>
+        <ul>
+          <li><i class="fas fa-check-circle"></i><span>Send <span class="highlight" id="payAmountInline">$0</span> to our bank account:</span></li>
+          <li><i class="fas fa-landmark"></i><span>Bank: <span class="highlight">First Heritage Bank</span></span></li>
+          <li><i class="fas fa-user"></i><span>Account Name: <span class="highlight">Luxury Culture Ltd</span></span></li>
+          <li><i class="fas fa-hashtag"></i><span>Account Number: <span class="highlight">0123 4567 8901</span></span></li>
+          <li><i class="fas fa-globe"></i><span>SWIFT / IBAN: <span class="highlight">FHBKUS33 / US12 3456 7890 1234</span></span></li>
+          <li><i class="fas fa-mobile-alt"></i><span>Mobile Money (optional): <span class="highlight">+1 (555) 019-8372</span></span></li>
+        </ul>
+      </div>
+
+      <!-- Upload proof -->
+      <div class="upload-section">
+        <h3><i class="fas fa-cloud-upload-alt"></i> UPLOAD PAYMENT PROOF</h3>
+        <div class="upload-zone" id="uploadZone">
+          <input type="file" id="proofFileInput" accept="image/*,application/pdf">
+          <div class="upload-zone-icon"><i class="fas fa-file-image"></i></div>
+          <div class="upload-zone-text">
+            <strong>Click to upload</strong> or drag & drop<br>
+            <small>Screenshot, receipt, or PDF · Max 10MB</small>
+          </div>
+        </div>
+
+        <!-- Paste proof text -->
+        <div class="paste-zone">
+          <label><i class="fas fa-paste" style="margin-right:5px; color:#c7a45b;"></i> Or paste transaction reference / proof text:</label>
+          <textarea class="paste-input" id="proofTextInput" placeholder="e.g. Transaction ID: TXN-8842-9931-002 · Paid $1,200 · Date: 12/05/2025"></textarea>
+        </div>
+
+        <!-- Preview -->
+        <div class="proof-preview" id="proofPreview">
+          <img src="" alt="Proof" class="proof-preview-thumb" id="proofThumb" style="display:none;">
+          <div class="proof-preview-info">
+            <div class="proof-preview-name" id="proofName">proof.png</div>
+            <div class="proof-preview-status" id="proofStatus"><i class="fas fa-check-circle"></i> Ready to submit</div>
+          </div>
+          <div class="proof-preview-remove" id="proofRemove"><i class="fas fa-trash-alt"></i></div>
+        </div>
+      </div>
+
+      <!-- Actions -->
+      <div class="modal-actions">
+        <button class="modal-btn modal-btn-secondary" id="cancelPaymentBtn"><i class="fas fa-arrow-left"></i> BACK</button>
+        <button class="modal-btn modal-btn-primary" id="submitProofBtn"><i class="fas fa-paper-plane"></i> SUBMIT PROOF</button>
+      </div>
+      <div class="demo-note">Demo mode — no real payment is processed.</div>
+    </div>
+  </div>
+
+  <!-- FLOATING WHATSAPP CHATBOT -->
+  <div class="whatsapp-float">
+    <div class="chat-bubble" id="chatBubble">
+      <strong>💬 LUXURY CONCIERGE</strong><br>
+      Hey sneakerhead! Need help? <br>Chat with us on WhatsApp <i class="fas fa-arrow-right"></i>
+    </div>
+    <button class="whatsapp-btn" id="whatsappBtn" aria-label="WhatsApp chat">
+      <i class="fab fa-whatsapp"></i>
+    </button>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 LUXURY CULTURE — DEMO MODE · ALL INTERACTIONS ARE SIMULATED</p>
+  </footer>
+
+  <script>
+    (function() {
+      // ---------- CART STATE ----------
+      let cart = [];  // each: { id, name, price, brand }
+
+      // DOM elements
+      const cartSidebar = document.getElementById('cartSidebar');
+      const overlay = document.getElementById('overlay');
+      const cartIcon = document.getElementById('cartIcon');
+      const closeCart = document.getElementById('closeCart');
+      const cartItemsContainer = document.getElementById('cartItems');
+      const cartCount = document.getElementById('cartCount');
+      const cartTotal = document.getElementById('cartTotal');
+      const checkoutBtn = document.getElementById('checkoutBtn');
+
+      // Payment modal elements
+      const paymentModalOverlay = document.getElementById('paymentModalOverlay');
+      const paymentModal = document.getElementById('paymentModal');
+      const modalClose = document.getElementById('modalClose');
+      const orderSummaryBox = document.getElementById('orderSummaryBox');
+      const payAmountInline = document.getElementById('payAmountInline');
+      const uploadZone = document.getElementById('uploadZone');
+      const proofFileInput = document.getElementById('proofFileInput');
+      const proofTextInput = document.getElementById('proofTextInput');
+      const proofPreview = document.getElementById('proofPreview');
+      const proofThumb = document.getElementById('proofThumb');
+      const proofName = document.getElementById('proofName');
+      const proofStatus = document.getElementById('proofStatus');
+      const proofRemove = document.getElementById('proofRemove');
+      const cancelPaymentBtn = document.getElementById('cancelPaymentBtn');
+      const submitProofBtn = document.getElementById('submitProofBtn');
+
+      // State for payment proof
+      let proofFile = null;
+      let proofPreviewURL = null;
+      let proofText = '';
+
+      // ---------- OPEN/CLOSE CART ----------
+      function openCart() {
+        cartSidebar.classList.add('open');
+        overlay.classList.add('active');
+      }
+
+      function closeCartSidebar() {
+        cartSidebar.classList.remove('open');
+        overlay.classList.remove('active');
+      }
+
+      cartIcon.addEventListener('click', openCart);
+      closeCart.addEventListener('click', closeCartSidebar);
+      overlay.addEventListener('click', closeCartSidebar);
+
+      // ---------- RENDER CART ----------
+      function renderCart() {
+        if (cart.length === 0) {
+          cartItemsContainer.innerHTML = `<div class="empty-cart-msg"><i class="fas fa-shopping-bag" style="font-size:2.5rem; display:block; margin-bottom:1rem; opacity:0.4;"></i>Your bag is empty</div>`;
+          cartTotal.textContent = '$0';
+          cartCount.textContent = '0';
+          return;
+        }
+
+        let itemsHtml = '';
+        let total = 0;
+        cart.forEach((item, index) => {
+          total += item.price;
+          itemsHtml += `
+            <div class="cart-item" data-index="${index}">
+              <div class="cart-item-icon"><i class="fas fa-shoe-prints"></i></div>
+              <div class="cart-item-details">
+                <div class="cart-item-name">${item.name}</div>
+                <div class="cart-item-price">$${item.price}</div>
+              </div>
+              <div class="cart-item-remove" data-index="${index}"><i class="fas fa-trash-alt"></i></div>
+            </div>
+          `;
+        });
+
+        cartItemsContainer.innerHTML = itemsHtml;
+        cartTotal.textContent = `$${total}`;
+        cartCount.textContent = cart.length;
+
+        // Attach remove listeners
+        document.querySelectorAll('.cart-item-remove').forEach(btn => {
+          btn.addEventListener('click', (e) => {
+            const index = parseInt(e.currentTarget.dataset.index, 10);
+            removeFromCart(index);
+          });
+        });
+      }
+
+      function removeFromCart(index) {
+        if (index >= 0 && index < cart.length) {
+          cart.splice(index, 1);
+          renderCart();
+        }
+      }
+
+      // ---------- ADD TO CART ----------
+      function addToCart(product) {
+        cart.push({
+          id: product.id,
+          name: product.name,
+          price: product.price,
+          brand: product.brand
+        });
+        renderCart();
+        cartIcon.style.transform = 'scale(1.2)';
+        setTimeout(() => cartIcon.style.transform = 'scale(1)', 150);
+      }
+
+      document.getElementById('productGrid').addEventListener('click', (e) => {
+        const btn = e.target.closest('.add-to-cart');
+        if (!btn) return;
+        const card = btn.closest('.product-card');
+        if (!card) return;
+
+        const id = card.dataset.id;
+        const name = card.dataset.name;
+        const price = parseFloat(card.dataset.price);
+        const brand = card.dataset.brand || 'LUXURY CULTURE';
+
+        addToCart({ id, name, price, brand });
+      });
+
+      // ---------- PAYMENT MODAL LOGIC ----------
+
+      // Open payment modal (called from checkout)
+      function openPaymentModal() {
+        if (cart.length === 0) {
+          alert('Your bag is empty. Add some sneakers first!');
+          return;
+        }
+        // Close cart sidebar
+        closeCartSidebar();
+        // Reset proof state
+        resetProof();
+        // Populate order summary
+        renderOrderSummary();
+        // Show modal
+        paymentModalOverlay.classList.add('active');
+        document.body.style.overflow = 'hidden';
+      }
+
+      // Close payment modal
+      function closePaymentModal() {
+        paymentModalOverlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+
+      function resetProof() {
+        if (proofPreviewURL) {
+          URL.revokeObjectURL(proofPreviewURL);
+          proofPreviewURL = null;
+        }
+        proofFile = null;
+        proofText = '';
+        proofFileInput.value = '';
+        proofTextInput.value = '';
+        proofPreview.classList.remove('show');
+        proofThumb.style.display = 'none';
+        proofThumb.src = '';
+        proofName.textContent = '';
+        proofStatus.innerHTML = '<i class="fas fa-check-circle"></i> Ready to submit';
+        proofStatus.style.color = '#25D366';
+        updateSubmitButton();
+      }
+
+      // Render order summary inside modal
+      function renderOrderSummary() {
+        if (cart.length === 0) return;
+        let total = 0;
+        let rows = '';
+        cart.forEach((item) => {
+          total += item.price;
+          rows += `
+            <div class="order-summary-row">
+              <span>${item.name}</span>
+              <span>$${item.price}</span>
+            </div>
+          `;
+        });
+        rows += `
+          <div class="order-summary-row total">
+            <span>TOTAL DUE</span>
+            <span class="amount">$${total}</span>
+          </div>
+        `;
+        orderSummaryBox.innerHTML = rows;
+        payAmountInline.textContent = `$${total}`;
+      }
+
+      // Update submit button state
+      function updateSubmitButton() {
+        const hasProof = proofFile !== null || proofText.trim().length > 0;
+        submitProofBtn.disabled = !hasProof;
+        if (!hasProof) {
+          submitProofBtn.innerHTML = '<i class="fas fa-paper-plane"></i> SUBMIT PROOF';
+          submitProofBtn.style.opacity = '0.4';
+          submitProofBtn.style.cursor = 'not-allowed';
+        } else {
+          submitProofBtn.innerHTML = '<i class="fas fa-paper-plane"></i> SUBMIT PROOF';
+          submitProofBtn.style.opacity = '1';
+          submitProofBtn.style.cursor = 'pointer';
+        }
+      }
+
+      // Handle file selection
+      function handleFileSelect(file) {
+        if (!file) return;
+        // Validate size (max 10MB)
+        if (file.size > 10 * 1024 * 1024) {
+          alert('File is too large. Please upload a file under 10MB.');
+          proofFileInput.value = '';
+          return;
+        }
+        // Validate type
+        const validTypes = ['image/jpeg', 'image/png', 'image/gif', 'image/webp', 'application/pdf'];
+        if (!validTypes.includes(file.type)) {
+          alert('Please upload an image or PDF file.');
+          proofFileInput.value = '';
+          return;
+        }
+
+        // Revoke old preview URL
+        if (proofPreviewURL) {
+          URL.revokeObjectURL(proofPreviewURL);
+          proofPreviewURL = null;
+        }
+
+        proofFile = file;
+        proofPreviewURL = URL.createObjectURL(file);
+
+        // Update preview
+        if (file.type.startsWith('image/')) {
+          proofThumb.src = proofPreviewURL;
+          proofThumb.style.display = 'block';
+        } else {
+          // PDF: show an icon instead
+          proofThumb.style.display = 'none';
+        }
+        proofName.textContent = file.name;
+        proofStatus.innerHTML = '<i class="fas fa-check-circle"></i> File attached';
+        proofStatus.style.color = '#25D366';
+        proofPreview.classList.add('show');
+
+        updateSubmitButton();
+      }
+
+      // Handle paste text change
+      proofTextInput.addEventListener('input', (e) => {
+        proofText = e.target.value;
+        if (proofText.trim().length > 0) {
+          // If there's no file, show a text-based preview status
+          if (!proofFile) {
+            proofPreview.classList.add('show');
+            proofThumb.style.display = 'none';
+            proofName.textContent = 'Transaction reference (text)';
+            proofStatus.innerHTML = '<i class="fas fa-check-circle"></i> Text proof provided';
+            proofStatus.style.color = '#25D366';
+          }
+        } else {
+          if (!proofFile) {
+            proofPreview.classList.remove('show');
+          }
+        }
+        updateSubmitButton();
+      });
+
+      // File input change
+      proofFileInput.addEventListener('change', (e) => {
+        const file = e.target.files[0];
+        if (file) {
+          handleFileSelect(file);
+        }
+      });
+
+      // Drag & drop
+      uploadZone.addEventListener('dragover', (e) => {
+        e.preventDefault();
+        uploadZone.classList.add('dragover');
+      });
+      uploadZone.addEventListener('dragleave', () => {
+        uploadZone.classList.remove('dragover');
+      });
+      uploadZone.addEventListener('drop', (e) => {
+        e.preventDefault();
+        uploadZone.classList.remove('dragover');
+        const file = e.dataTransfer.files[0];
+        if (file) {
+          handleFileSelect(file);
+        }
+      });
+
+      // Remove proof
+      proofRemove.addEventListener('click', () => {
+        resetProof();
+      });
+
+      // Cancel button
+      cancelPaymentBtn.addEventListener('click', closePaymentModal);
+
+      // Close modal on X or overlay click (but not on modal content)
+      modalClose.addEventListener('click', closePaymentModal);
+      paymentModalOverlay.addEventListener('click', (e) => {
+        if (e.target === paymentModalOverlay) {
+          closePaymentModal();
+        }
+      });
+
+      // ESC key closes modal
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') {
+          if (paymentModalOverlay.classList.contains('active')) {
+            closePaymentModal();
+          } else if (cartSidebar.classList.contains('open')) {
+            closeCartSidebar();
+          }
+        }
+      });
+
+      // Submit proof
+      submitProofBtn.addEventListener('click', () => {
+        const hasProof = proofFile !== null || proofText.trim().length > 0;
+        if (!hasProof) {
+          alert('Please upload a file or paste transaction details before submitting.');
+          return;
+        }
+
+        // Build order summary for confirmation
+        const total = cart.reduce((sum, i) => sum + i.price, 0);
+        const itemCount = cart.length;
+
+        let proofDetails = '';
+        if (proofFile) {
+          proofDetails = `File: ${proofFile.name} (${(proofFile.size / 1024).toFixed(1)} KB)`;
+        } else if (proofText.trim().length > 0) {
+          proofDetails = `Reference: ${proofText.trim().substring(0, 60)}${proofText.trim().length > 60 ? '...' : ''}`;
+        }
+
+        // Simulate submission
+        alert(
+          `✅ PROOF SUBMITTED — DEMO MODE\n\n` +
+          `Order: ${itemCount} item(s)\n` +
+          `Total: $${total}\n` +
+          `Proof: ${proofDetails}\n\n` +
+          `In a live environment, your payment proof would be sent for verification.\n` +
+          `You would receive a confirmation email shortly.`
+        );
+
+        // Clear cart after successful submission (demo behavior)
+        cart = [];
+        renderCart();
+        closePaymentModal();
+        resetProof();
+      });
+
+      // Wire up checkout button
+      checkoutBtn.addEventListener('click', openPaymentModal);
+
+      // ---------- WHATSAPP FLOATING CHATBOT ----------
+      const whatsappBtn = document.getElementById('whatsappBtn');
+      const chatBubble = document.getElementById('chatBubble');
+
+      setTimeout(() => {
+        chatBubble.classList.add('show');
+      }, 1500);
+
+      whatsappBtn.addEventListener('click', () => {
+        chatBubble.classList.toggle('show');
+        if (chatBubble.classList.contains('show')) {
+          console.log('Demo: WhatsApp chat would open.');
+        }
+        alert('📱 DEMO MODE: WhatsApp chat would open here.\n\nIn a live site, this would connect you to our concierge.');
+      });
+
+      // ---------- INITIAL RENDER ----------
+      renderCart();
+      updateSubmitButton();
+
+      // ---------- SMOOTH SCROLL ----------
+      document.querySelectorAll('a[href="#collection"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+          e.preventDefault();
+          document.querySelector('#collection').scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+    })();
+  </script>
+</body>
+</html>
